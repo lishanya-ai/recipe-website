@@ -1,0 +1,75 @@
+nav{
+    background-color: black;
+    color: white;
+}
+li,ul,h1{
+    display:inline;
+}
+ul{
+    margin-left: 60%;
+    
+}
+li{
+    color:gray;
+    cursor:pointer;
+}
+li:hover{
+    color:white;
+}
+.products{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+    
+}
+.order-btn{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.box{
+    width:220px;
+    border:2px solid orange;
+    text-align:center;
+    padding:10px;
+}
+
+.box img{
+    width:220px;
+    height:220px;
+}
+
+.box h3{
+    margin-top:10px;
+}
+h2{
+    text-align: center;
+}
+.contact{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding:20px;
+}
+.send-btn{
+    background-color: yellow;
+    color: black;
+    border: none;
+    width: 400px;
+    height: 35px;
+    display:block;
+    margin; 20px auto;
+}
+.contact table{
+    margin :20px auto;
+}
+.contact form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
